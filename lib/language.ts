@@ -45,7 +45,7 @@ export const translations = {
     upcomingEvents: "Upcoming Events",
     needHelp: "Need Help?",
     chatWithCareerBuddy: "Chat with Career Buddy",
-    browseHelpArticles: "Browse Help Articles",
+    browseStudyMaterials: "Browse Study Materials",
     nearbyColleges: "Nearby Colleges",
     upcomingDeadlines: "Deadlines",
     scholarshipsAvailable: "Scholarships",

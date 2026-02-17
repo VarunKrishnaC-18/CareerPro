@@ -463,9 +463,11 @@ export default function DashboardPage() {
                   {t("chatWithCareerBuddy")}
                 </Button>
                 <Button variant="outline" size="sm" className="w-full justify-start bg-transparent">
-                  <BookOpen className="w-4 h-4 mr-2" />
-                  {t("browseHelpArticles")}
-                </Button>
+  <BookOpen className="w-4 h-4 mr-2" />
+  <a href="https://drive.google.com/drive/folders/1adJXASG6YgIe9s9R1UFDI18YmHu2uuof?usp=share_link" className="text-blue-500 hover:underline" target="_blank" rel="noopener noreferrer">
+    {t("browse Study Materials")}
+  </a>
+</Button>
               </CardContent>
             </Card>
           </div>
